@@ -18,6 +18,8 @@ PLATFORMS = [BINARY_SENSOR, CLIMATE, NUMBER, SELECT, SENSOR, SWITCH, WATER_HEATE
 # Configuration and options
 CONF_APP_VERSION = "app_version"
 CONF_USER_PREFIX = "user_prefix"
+CONF_REFRESH_DELAY = "refresh_delay"
+DEFAULT_REFRESH_DELAY = 5
 
 SUPPORTED_ENERGY_MEASUREMENT_TYPES = [MeasurementType.SUM_ENERGY_GAS_HEATING, MeasurementType.SUM_ENERGY_GAS_WATER,
                                       MeasurementType.SUM_ENERGY_ELEC_HEATING, MeasurementType.SUM_ENERGY_ELEC_WATER]
